@@ -1,4 +1,4 @@
 app: demo-app 
-version: 1.0 
-replicas: 2 
+version: 1.1 
+replicas: 3 
 environment: production 
